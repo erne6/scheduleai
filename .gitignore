@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.log
+edge-check-stdout.txt
+edge-check-stderr.txt
+.edge-check-profile/

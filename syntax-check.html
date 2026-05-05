@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>ScheduleAI Syntax Check</title>
+  </head>
+  <body>
+    <script type="module">
+      try {
+        await import('./src/services/optimizer.js');
+        await import('./src/services/ics-parser.js');
+        await import('./src/ui/app-shell.js');
+        await import('./src/state/app-state.js');
+        await import('./src/services/session-storage.js');
+        document.body.innerHTML = '<pre id="result">OK: ScheduleAI modules imported successfully.</pre>';
+      } catch (error) {
+        document.body.innerHTML = `<pre id="result">ERROR: ${error && error.stack ? error.stack : error}</pre>`;
+      }
+    </script>
+  </body>
+</html>
